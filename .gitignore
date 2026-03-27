@@ -1,0 +1,20 @@
+/node_modules
+/public/hot
+/public/2025 Trophies and Awards Catalogue.pdf
+/public/admin_theme/2025 Trophies and Awards Catalogue.pdf
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/storage/*.key
+/storage/framework/
+/storage/logs/
+.env
+/node_modules

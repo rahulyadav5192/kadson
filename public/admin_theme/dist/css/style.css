@@ -1,0 +1,82 @@
+.navbar-danger {
+    background: linear-gradient(46deg, #272f3f, #688098);
+}
+
+.sidebar-dark-indigo .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-light-indigo .nav-sidebar > .nav-item > .nav-link.active {
+    background: linear-gradient(46deg, #272f3f, #688098);
+
+    color: #fff;
+}
+
+[class*="sidebar-light-"] .nav-treeview > .nav-item > .nav-link.active,
+[class*="sidebar-light-"] .nav-treeview > .nav-item > .nav-link.active:hover {
+    background: linear-gradient(46deg, #272f3f, #688098);
+    color: #ffffff;
+}
+
+[class*="sidebar-light-"] .nav-treeview > .nav-item > .nav-link:hover {
+    background: linear-gradient(46deg, #272f3f, #688098);
+}
+
+.nav-pills .nav-link:not(.active):hover {
+    color: #ffffff;
+}
+
+.badge-primary {
+    background: linear-gradient(46deg, #272f3f, #688098);
+}
+
+.main-footer {
+    background: linear-gradient(46deg, #272f3f, #688098);
+    color: #ffffff;
+}
+
+.card-primary:not(.card-outline) > .card-header {
+    background: linear-gradient(46deg, #272f3f, #688098);
+}
+
+.btn-success {
+    background: linear-gradient(46deg, #272f3f, #688098);
+    border-color: #dd76f0;
+}
+
+.card {
+    box-shadow: 0 0 1px rgb(211 124 239), 0 1px 3px rgb(62 214 225);
+}
+
+/*.watermark{
+	position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    opacity: 0.1;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+    background-image:  url("http://localhost:8000/common/mes_logo.png");
+    background-position: center;  
+  	background-repeat: no-repeat;
+  	background-attachment: fixed;
+}*/
+
+.dropdown-item:focus,
+.dropdown-item:hover {
+    background: linear-gradient(46deg, #272f3f, #688098);
+    color: #ffffff;
+}
+
+.os-theme-light > .os-scrollbar > .os-scrollbar-track > .os-scrollbar-handle {
+    background: linear-gradient(46deg, #272f3f, #688098);
+}
+
+.layout-fixed .main-sidebar {
+    overflow-x: auto;
+    text-align: justify;
+}
+.nav-sidebar .nav-link > .right:nth-child(2),
+.nav-sidebar .nav-link > p > .right:nth-child(2) {
+    right: 1.52rem;
+}

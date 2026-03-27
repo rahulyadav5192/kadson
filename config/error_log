@@ -1,0 +1,28 @@
+[21-Dec-2025 15:54:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/suncleaning/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/suncleaning/public_html/config/services.php on line 18
+[21-Dec-2025 15:54:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/suncleaning/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/suncleaning/public_html/config/services.php on line 18
+[21-Dec-2025 15:54:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/suncleaning/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/suncleaning/public_html/config/services.php on line 18
+[02-Jan-2026 20:35:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/suncleaning/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/suncleaning/public_html/config/database.php on line 18
+[20-Jan-2026 19:13:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/suncleaning/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/suncleaning/public_html/config/services.php on line 18
+[31-Jan-2026 15:20:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/suncleaning/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/suncleaning/public_html/config/services.php on line 18
+[22-Feb-2026 09:19:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/suncleaning/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/suncleaning/public_html/config/app.php on line 16

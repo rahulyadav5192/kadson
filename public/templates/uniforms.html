@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Kadsons Printing & Embroidery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #475569;
+            /* Small text / Body color */
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .heading-color {
+            color: #0F1E3A;
+            /* Headings color */
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(10, 25, 47, 0.85), rgba(10, 25, 47, 0.85)),
+                url('https://images.pexels.com/photos/2675061/pexels-photo-2675061.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .text-accent {
+            color: #3A6EA5;
+        }
+
+        .bg-accent {
+            background-color: #3A6EA5;
+        }
+
+        .placeholder-blue {
+            background-color: #3A6EA5;
+        }
+
+        .placeholder-black {
+            background-color: #000000;
+        }
+
+        .footer-bg {
+            background-color: #000000;
+        }
+
+        .btn-primary {
+            background-color: #3A6EA5;
+            color: white;
+            transition: background-color 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: #2d5582;
+        }
+
+        /* Overriding some tailwind defaults for consistency */
+        .text-small-custom {
+            color: #475569;
+        }
+
+        .text-heading-custom {
+            color: #0F1E3A;
+        }
+    </style>
+</head>
+
+<body class="bg-white overflow-x-hidden">
+
+    <!-- Header & Hero Section -->
+    <header class="hero-bg text-white min-h-[80vh] flex flex-col relative">
+        <!-- Header / Navbar -->
+        <nav class="absolute top-0 left-0 w-full z-50 px-6 py-8 text-white">
+            <div class="max-w-7xl mx-auto flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-2 cursor-pointer hover:opacity-80 transition-opacity">
+                    <img src="logo.png" alt="KADSONS Logo" class="h-12 md:h-20">
+                </a>
+
+                <div class="hidden md:flex items-center gap-8 text-md font-medium">
+                    <a href="index.html" class="text-gray-400 hover:text-white transition-colors">Home</a>
+                    <a href="about.html" class="text-gray-400 hover:text-white transition-colors">About Us</a>
+                    <a href="prodlist.html" class="text-gray-400 hover:text-white transition-colors">Our Products</a>
+                    <div class="relative group">
+                        <button class="text-white border-b-2 border-white pb-1 flex items-center gap-1">
+                            Our Services <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                        </button>
+                        <!-- Dropdown -->
+                        <div
+                            class="absolute left-0 mt-2 w-56 bg-white rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 overflow-hidden transform origin-top scale-95 group-hover:scale-100 border border-gray-100">
+                            <div class="py-2">
+                                <a href="services.html"
+                                    class="block px-4 py-2 text-sm text-[#0F1E3A] hover:bg-slate-50 hover:text-[#3A6EA5] font-medium transition-colors">Printing
+                                    & Embroidery</a>
+                                <a href="uniforms.html"
+                                    class="block px-4 py-2 text-sm text-[#0F1E3A] hover:bg-slate-50 hover:text-[#3A6EA5] font-medium transition-colors">Uniform
+                                    Services</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="blog.html" class="text-gray-400 hover:text-white transition-colors">Blog</a>
+                </div>
+
+                <div class="flex items-center gap-4 md:gap-6">
+                    <a href="contact.html" class="btn-primary px-6 py-2 rounded-full text-md font-semibold hidden md:inline-flex">Contact
+                        Us</a>
+                    <a href="cart.html" class="relative cursor-pointer block hover:opacity-80 transition-opacity">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span
+                            class="absolute -top-1 -right-1 bg-white text-black text-[8px] rounded-full w-3 h-3 flex items-center justify-center font-bold">0</span>
+                    </a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none flex items-center justify-center">
+                    <i data-lucide="menu" class="w-7 h-7"></i>
+                </button>
+</div>
+            </div>
+        </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-slate-900/95 backdrop-blur-md z-[100] hidden flex-col transition-all duration-300">
+        <div class="flex items-center justify-between px-6 py-6 border-b border-white/10">
+            <a href="index.html">
+                <img src="logo.png" alt="KADSONS Logo" class="h-12">
+            </a>
+            <button id="close-menu-btn" class="text-white hover:text-gray-300">
+                <i data-lucide="x" class="w-8 h-8"></i>
+            </button>
+        </div>
+        <div class="flex flex-col flex-grow p-6 overflow-y-auto gap-2">
+            <a href="index.html" class="text-white text-xl font-medium py-3 border-b border-white/10 hover:text-brand-blue transition-colors">Home</a>
+            <a href="about.html" class="text-white text-xl font-medium py-3 border-b border-white/10 hover:text-brand-blue transition-colors">About Us</a>
+            <a href="prodlist.html" class="text-white text-xl font-medium py-3 border-b border-white/10 hover:text-brand-blue transition-colors">Our Products</a>
+            
+            <div class="py-3 border-b border-white/10 flex flex-col gap-3">
+                <span class="text-gray-400 text-sm uppercase tracking-wider font-bold">Our Services</span>
+                <a href="services.html" class="text-white text-lg hover:text-brand-blue transition-colors pl-4">Printing & Embroidery</a>
+                <a href="uniforms.html" class="text-white text-lg hover:text-brand-blue transition-colors pl-4">Uniform Services</a>
+            </div>
+            
+            <a href="blog.html" class="text-white text-xl font-medium py-3 border-b border-white/10 hover:text-brand-blue transition-colors">Blog</a>
+            
+            <div class="mt-8 flex justify-center">
+                <a href="contact.html" class="bg-[#3A6EA5] text-white px-8 py-4 rounded-full flex items-center justify-center font-bold text-lg hover:bg-[#2d5582] transition-colors w-full text-center">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+
+        <!-- Hero Content -->
+        <div
+            class="flex-grow container mx-auto px-6 flex flex-col items-center justify-center text-center max-w-5xl py-20 mt-16">
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-8 text-white">
+                Top Uniform Suppliers <br class="hidden md:block"> in Abu Dhabi
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 leading-relaxed max-w-4xl">
+                It’s that time of year again in the United Arab Emirates when sports enthusiasts are gearing up for the
+                season. Many are on the lookout for top-notch sports uniform manufacturers and suppliers throughout the
+                UAE. Look no further than Kadsons – we stand as a leading uniform supplier based in Abu Dhabi,
+                specializing in a wide range of sports uniforms in Dubai, team sports attire, and customizable
+                sportswear, all available at highly competitive prices.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content Sections -->
+    <main class="py-20 space-y-32">
+
+        <!-- Section 1 -->
+        <section class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1 space-y-6">
+                    <span class="text-accent text-xs font-bold uppercase tracking-widest">Custom Uniforms</span>
+                    <h2 class="text-3xl font-bold text-heading-custom">Custom Uniforms for Every Need</h2>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        Looking for the best uniform to represent your brand or team? Kadsons specializes in designing
+                        and manufacturing custom uniforms tailored to meet your specific requirements. Whether you’re in
+                        the sports industry, healthcare, or hospitality, we’ve got you covered.
+                    </p>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        With a team of professionals dedicated to perfection, we ensure that each uniform we produce
+                        meets the highest standards of quality. Our uniform manufacturing process includes strict
+                        quality control to eliminate any manufacturing defects.
+                    </p>
+                </div>
+                <div class="flex-1 w-full">
+                    <div class="w-full aspect-[4/3] rounded-xl overflow-hidden shadow-lg border border-gray-100">
+                        <img src="assets/Custom-Uniforms-2.webp" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="flex-1 space-y-6">
+                    <span class="text-accent text-xs font-bold uppercase tracking-widest">Team Sports Uniform Supplier
+                        in UAE</span>
+                    <h2 class="text-3xl font-bold text-heading-custom">Team Sports Uniforms</h2>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        Our team sports uniforms are designed to foster team unity and enhance athletic performance. We
+                        understand that each team has its unique identity, and that’s why we offer customization
+                        options.
+                    </p>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        From selecting your team colors to adding logos and player names, our custom sports uniforms in
+                        Dubai allow you to create a distinctive look that represents your team’s spirit. Choose Kadsons
+                        for sports uniforms in Dubai that are a cut above the rest. Let’s gear up for success together!
+                    </p>
+                </div>
+                <div class="flex-1 w-full">
+                    <div class="w-full aspect-[4/3] rounded-xl overflow-hidden shadow-lg border border-gray-100">
+                        <img src="assets/Customized-Brand-Uniforms.webp" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1 space-y-6">
+                    <span class="text-accent text-xs font-bold uppercase tracking-widest">School Uniforms</span>
+                    <h2 class="text-3xl font-bold text-heading-custom">Enhance Kids Learning</h2>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        We understand the importance of a well-equipped school environment. That’s why we offer
+                        high-quality school uniforms so your child can stand out amongst his/her class. We also provide
+                        school uniforms that can be custom tailored to perfection for your child.
+                    </p>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        Our commitment to education goes hand in hand with our dedication to providing top-notch
+                        uniforms for students. You can also reach out to us to tailor your child’s school uniform as
+                        back to school season is now upon us!
+                    </p>
+                </div>
+                <div class="flex-1 w-full">
+                    <div class="w-full aspect-[4/3] rounded-xl overflow-hidden shadow-lg border border-gray-100">
+                        <img src="assets/school-uniform-1024x683.webp" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                <div class="flex-1 space-y-6">
+                    <span class="text-accent text-xs font-bold uppercase tracking-widest">Customized Brand
+                        Uniforms</span>
+                    <h2 class="text-3xl font-bold text-heading-custom">Reflect Your Identity</h2>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        Your brand’s identity is unique, and your uniforms should reflect that uniqueness. At Kadsons,
+                        we specialize in creating customized brand uniforms that align perfectly with your company’s
+                        image and values.
+                    </p>
+                    <p class="text-small-custom leading-relaxed text-sm">
+                        Whether you’re in need of corporate attire or specialized work uniforms, we’ve got you covered.
+                        Ready to take your team’s appearance and performance to the next level? Contact Kadsons today to
+                        discuss your custom sports uniform needs. Our team of professionals is here to assist you in
+                        designing the perfect uniforms that reflect your team’s identity and up your game.
+                    </p>
+                </div>
+                <div class="flex-1 w-full">
+                    <div class="w-full aspect-[4/3] rounded-xl overflow-hidden shadow-lg border border-gray-100">
+                        <img src="assets/Team-Sports-Uniform.webp" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-[#3A6EA5]/20 pt-20 pb-10 px-6 text-[#3A6EA5]">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+                <!-- Logo & Social -->
+                <div class="space-y-6">
+                    <div class="flex items-center gap-3">
+                        <img src="logo-footer.png" alt="KADSONS Logo" class="h-24">
+                    </div>
+                    <div class="flex gap-4 pt-4">
+                        <a href="#" class="text-accent hover:text-[#3A6EA5] transition-colors"><i data-lucide="facebook"
+                                class="w-5 h-5"></i></a>
+                        <a href="#" class="text-accent hover:text-[#3A6EA5] transition-colors"><i
+                                data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="text-accent hover:text-[#3A6EA5] transition-colors"><i data-lucide="twitter"
+                                class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold mb-6 text-[#3A6EA5]">Quick Links</h4>
+                    <ul class="space-y-4 text-sm text-[#3A6EA5]">
+                        <li><a href="index.html" class="hover:text-[#3A6EA5]">Home</a></li>
+                        <li><a href="about.html" class="hover:text-[#3A6EA5]">About Us</a></li>
+                        <li><a href="prodlist.html" class="hover:text-[#3A6EA5] transition-colors">Our Products</a></li>
+                        <li><a href="blog.html" class="hover:text-[#3A6EA5]">Blog</a></li>
+                        <li><a href="contact.html" class="hover:text-[#3A6EA5]">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Other Pages -->
+                <div>
+                    <h4 class="font-bold mb-6 text-[#3A6EA5]">Other Pages</h4>
+                    <ul class="space-y-4 text-sm text-[#3A6EA5]">
+                        <li><a href="prodlist.html" class="hover:text-[#3A6EA5]">Shop</a></li>
+                        <li><a href="services.html" class="hover:text-[#3A6EA5]">Services</a></li>
+                        <li><a href="#" class="hover:text-[#3A6EA5]">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-[#3A6EA5]">Our Clients</a></li>
+                        <li><a href="prodlist.html" class="hover:text-[#3A6EA5]">Gift Collection</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div class="space-y-4">
+                    <h4 class="font-bold mb-6 text-[#3A6EA5]">Contact</h4>
+                    <div class="text-[11px] font-bold text-[#3A6EA5] leading-relaxed uppercase">
+                        AL SHUMOOKH SPORTS & GIFTS SHOP
+                    </div>
+                    <p class="text-xs text-[#3A6EA5]">Fatima Bint Mubarak St - Abu Dhabi</p>
+                    <p class="text-xs text-[#3A6EA5]">Phone: +971 55 258 3032</p>
+                    <p class="text-xs text-[#3A6EA5]">Phone: 02 674 3558</p>
+                    <p class="text-xs text-[#3A6EA5]">info@kadsons.com</p>
+                </div>
+            </div>
+            <div class="border-t border-[#3A6EA5]/20 pt-8 text-center">
+                <p class="text-[10px] text-[#3A6EA5] tracking-wider">Copyright ©2024 Kadsons. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const closeBtn = document.getElementById('close-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if(mobileBtn && closeBtn && mobileMenu) {
+                mobileBtn.addEventListener('click', () => {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenu.classList.add('flex');
+                    document.body.style.overflow = 'hidden';
+                });
+
+                closeBtn.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    document.body.style.overflow = '';
+                });
+            }
+        });
+    </script>
+
+</body>
+
+</html>
